@@ -47,20 +47,20 @@ cask "quietcontrol" do
     so macOS Gatekeeper still applies. Homebrew verifies the pinned DMG
     SHA-256; after installing, open QuietControl and approve it via
     System Settings > Privacy & Security > Open Anyway, or deliberately remove
-    quarantine with `xattr -dr com.apple.quarantine
-    /Applications/QuietControl.app` only after you trust this release. No
-    --no-quarantine shortcut is provided. Do not disable Gatekeeper or SIP.
+    quarantine with `xattr -dr com.apple.quarantine /Applications/QuietControl.app`
+    only after you trust this release. No --no-quarantine shortcut is provided.
+    Do not disable Gatekeeper or SIP.
 
     Homebrew 6+ requires trusting non-official taps/casks. Install with the
-    fully qualified name (`brew install --cask
-    narendran-kannan/quietcontrol/quietcontrol`) or run `brew trust --cask
-    narendran-kannan/quietcontrol/quietcontrol` after tapping. Check current
-    Homebrew docs if your version handles tap trust differently.
+    fully qualified name (`brew install --cask narendran-kannan/quietcontrol/quietcontrol`)
+    or run `brew trust --cask narendran-kannan/quietcontrol/quietcontrol` after
+    tapping. Check current Homebrew docs if your version handles tap trust
+    differently.
 
     Before uninstalling, turn off Launch at Login in QuietControl's footer and
     remove QuietControl from System Settings > General > Login Items if it is
     still listed. Your local settings live under
-    ~/Library/Application Support/QuietControl; `brew uninstall --zap --cask
-    quietcontrol` removes them.
+    ~/Library/Application Support/QuietControl; `brew uninstall --zap --cask quietcontrol`
+    removes them.
   EOS
 end
