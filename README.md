@@ -48,6 +48,13 @@ trust differently (Homebrew 5 and earlier predate default tap trust).
   ```
 - Do **not** disable Gatekeeper or SIP. `--no-quarantine` is deprecated/removed
   in current Homebrew and is not provided by this tap.
+- **Managed/work Macs:** if your Mac's MDM/work profile allows only **App Store
+  and identified ("Known") developers** (or App Store only), macOS disables the
+  Open Anyway override and this ad-hoc cask cannot run. "Identified developer"
+  requires paid Apple Developer Program membership (~US$99/year) with a
+  Developer ID Application certificate and Apple notarization (or App Store
+  distribution); free accounts and individual fee waivers are not available.
+  Ask IT/MDM or wait for a notarized release; do not bypass the work profile.
 - Only QC Ultra Headphones Gen 1 (`0x4066`, firmware `1.6.7+g6ebabd2`) is
   live-verified; Gen 2 and Earbuds 2 remain unverified.
 - Ad-hoc rebuilds change the code identity, so upgrades may require re-granting

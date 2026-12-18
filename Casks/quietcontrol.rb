@@ -51,6 +51,12 @@ cask "quietcontrol" do
     only after you trust this release. No --no-quarantine shortcut is provided.
     Do not disable Gatekeeper or SIP.
 
+    Managed/work Macs restricted to App Store and identified ("Known")
+    developers disable Open Anyway, so this ad-hoc cask cannot run there.
+    Identified developer status requires paid Apple Developer Program
+    membership (~US$99/year) with Developer ID signing and notarization (or App
+    Store distribution). Ask IT/MDM or wait for a notarized release.
+
     Homebrew 6+ requires trusting non-official taps/casks. Install with the
     fully qualified name (`brew install --cask narendran-kannan/quietcontrol/quietcontrol`)
     or run `brew trust --cask narendran-kannan/quietcontrol/quietcontrol` after
